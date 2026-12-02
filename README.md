@@ -3,6 +3,7 @@ LI post creator<p>
 
 Use it over here: https://kbmsg.github.io/lotus-evangelist<p>
 
+v97 still fixing things that are wrong or falling off the screen <p>
 v96 More cleanup after it messed up changes in 94 and 95 <p>
 v95 Fits everything into one window, no scrolling <p>
 v94 fixes the right side not stopping in the window and reduces 5 angles to 2 that are contrarian <p>
