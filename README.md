@@ -3,6 +3,7 @@ LI post creator<p>
 
 Use it over here: https://kbmsg.github.io/lotus-evangelist<p>
 
+v94 fixes right side not stopping in the window and reduces 5 angles to 2 that are contrarian <p>
 v93 fixes tone, sentence structure, and paragraphs. Also reviews prior posts <p>
 v92 fixed the suggestions to learn from the topic and seed idea<p>
 v91 changes again to be more focused and fractional cio <p>
