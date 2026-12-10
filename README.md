@@ -3,6 +3,7 @@ LI post creator<p>
 
 Use it over here: https://kbmsg.github.io/lotus-evangelist<p>
 
+v100 clean up ai lop and regurgitating repetitive phrases <p>
 v98 fix tone and get rid of cliches that came back <p>
 v97 still fixing things that are wrong or falling off the screen <p>
 v96 More cleanup after it messed up changes in 94 and 95 <p>
